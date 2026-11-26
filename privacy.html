@@ -19,7 +19,7 @@
 </header>
 
 <h1>Privacy Policy</h1>
-<p class="meta">Effective October 5, 2026 · Last updated October 6, 2026 · Applies to the current Spently 1.0 app for iPhone</p>
+<p class="meta">Effective October 5, 2026 · Last updated November 26, 2026 · Applies to Spently 1.4 for iPhone</p>
 
 <div class="summary">
   <p><strong>The short version.</strong> Spently does not require a Spently account and includes no advertising, tracking or third-party analytics SDKs. Your financial records are stored on your iPhone and synced to your private iCloud database when iCloud Sync is enabled.</p>
@@ -54,6 +54,7 @@
   <li><strong>Financial records</strong>: expenses and income, amounts, currencies, dates, categories, subcategories, merchants or payees, notes, entry sources and recurring or installment details. Saved entries may contain text extracted from receipts.</li>
   <li><strong>Voice transcripts and drafts</strong>: the text of spoken entries can be saved with a record. Siri entries that need your review are kept locally with their amounts, dates, categories, notes and transcripts until their review is closed or Erase All Entries clears them on that iPhone.</li>
   <li><strong>Categories and preferences</strong>: category names, emoji, ordering, currencies, exchange rates, appearance, onboarding choices and other settings. Suggestions are derived locally from your existing entries.</li>
+  <li><strong>Apple Pay payments</strong>: when you set up Spently's Apple Pay shortcut, each payment's amount, currency and shop name. For payments made online or in apps, the text of Wallet's payment notification is read on your iPhone for the amount and shop; the text itself isn't kept. On this iPhone Spently also remembers the category and name you chose for each shop, the kind of place Apple Maps found for a shop (up to 500 shops), suggestions you dismissed (for 30 days), when the last payment came in and whether payments are paused.</li>
   <li><strong>Optional location information</strong>: coordinates and a place name attached to an entry when location recording is enabled. Travel-currency preferences include the detected or accepted country, selected currency, last check time and time zone.</li>
   <li><strong>Pro access</strong>: the app reads verified purchase information from Apple to determine subscription or lifetime access, expiration and renewal status. It caches whether Pro was last active on this device.</li>
   <li><strong>Free-use counters</strong>: the total number of free questions used and the number of receipt scans used in the current calendar month. These are stored locally to apply the free allowances, not sent to an analytics service.</li>
@@ -94,6 +95,10 @@
 <h3>Siri and Shortcuts</h3>
 <p>When you use Siri, Apple processes your request according to its Siri privacy settings and policies. Spently receives text from the request and can return a response to Siri. Within Spently, parsing and spending calculations occur on the device. Entries that cannot be completed immediately may be stored as pending reviews, including their transcripts. Open the app and save or dismiss each review to remove that pending draft. Erase All Entries also clears pending reviews on that iPhone; pending review drafts are not synced between devices.</p>
 
+<h3>Apple Pay payments</h3>
+<p>Spently can add Apple Pay payments by itself through a Shortcuts automation that you set up and control in the Shortcuts app. Spently does not read Wallet, your cards or your bank: it receives only what the automation passes to it, which is the payment's amount and shop name or the text of Wallet's payment notification. Each payment is saved as an entry like any other: on your iPhone, in your private iCloud database when iCloud Sync is on and with its location when Save Location is on. A payment made before the iPhone's first unlock after a restart is held in a small file on the iPhone that stays readable before that first unlock, so it can be added afterwards; the file is cleared once the payment is added. You can pause payments in Settings › Apple Pay or turn the automation off in Shortcuts.</p>
+<p>For a shop Spently doesn't know, it can look up the shop's name and town in Apple Maps to find what kind of place it is (a café or a pharmacy, for example), near the rough area of your iPhone when location access is allowed. The amount and the card are never sent. Turn off Look Up Shops in Maps in Settings › Apple Pay to stop these lookups. Categories are also suggested from your past entries and, where available, by Apple's on-device model. A suggestion is never saved until you choose it.</p>
+
 <h3>Widgets and app lock</h3>
 <p>Widgets use the locally stored summary described above. Pro widgets can show financial information outside the app. Without Pro, restricted widgets use sample content. When app lock is enabled, the app is designed to replace personal widget data with a locked summary; widget updates are controlled in part by iOS and may not appear immediately. Use your iPhone's Lock Screen and widget privacy settings to control what can be displayed outside the app.</p>
 <p>App lock uses iOS authentication, such as Face ID, Touch ID or the device passcode. Spently does not receive your biometric data or passcode. It stores lock preferences and timing information locally to apply the selected delay. App lock is an access-control feature, not separate encryption for exported files.</p>
@@ -123,14 +128,14 @@
     <tr><td>Location While Using the App</td><td>Used for optional entry locations and travel-currency detection. Revoke location permission in the iPhone's Settings app or control the features separately in Spently.</td></tr>
     <tr><td>Photos</td><td>Spently uses the system picker for images you select. It does not request full photo-library access.</td></tr>
     <tr><td>Face ID or device authentication</td><td>Used when you enable app lock. Authentication is performed by iOS.</td></tr>
-    <tr><td>Notifications</td><td>The current app does not request permission for visible notifications. CloudKit uses silent background notifications for sync.</td></tr>
+    <tr><td>Notifications</td><td>Spently does not request permission for notifications of its own. When Spently's Apple Pay automation runs, Shortcuts may show a notification; turn it off with Notify in the automation. CloudKit uses silent background notifications for sync.</td></tr>
   </tbody>
 </table>
 <p>Denying optional permissions does not prevent basic manual expense and income tracking. It limits the features that require those permissions.</p>
 
 <h2 id="third-parties">7. External services</h2>
 <ul>
-  <li><strong>Apple</strong>: CloudKit and device backups where enabled; Maps for coordinate lookups; Siri for Siri requests; speech/model downloads; App Store payments, purchase verification and platform diagnostics. See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a> and the privacy information for the relevant service in your device settings.</li>
+  <li><strong>Apple</strong>: CloudKit and device backups where enabled; Maps for place names and for looking up shops from Apple Pay payments; Siri for Siri requests; speech/model downloads; App Store payments, purchase verification and platform diagnostics. See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a> and the privacy information for the relevant service in your device settings.</li>
   <li><strong>ExchangeRate-API</strong>: receives requests for public rates and network connection information. See its <a href="https://www.exchangerate-api.com/terms">Terms of Service and Privacy Policy</a>.</li>
   <li><strong>Services you choose</strong>: your email provider and the developer's email provider process support correspondence. File-storage providers process exports and imports you choose to store with them. Opening a website link sends a normal web request to that site's host.</li>
 </ul>
@@ -141,6 +146,7 @@
   <li><strong>Saved entries</strong>: retained until deleted. Deleting an entry removes its associated saved transcript and location from the app's database. With iCloud Sync enabled, deletion is sent to your other synced devices when sync completes.</li>
   <li><strong>Erase All Entries</strong>: in Settings › Data Management, this removes saved entries and repeating rules. With iCloud Sync enabled, those deletions reach your other synced devices when sync completes. It also clears pending Siri review drafts on the iPhone where you use it; pending drafts on other devices must be cleared on those devices. It does not clear categories, all preferences, free-use counters or purchase history. Categories can be deleted separately. Backups and exports you saved elsewhere are not deleted.</li>
   <li><strong>Pending Siri reviews</strong>: remain in local preferences until their individual review is closed, whether saved or dismissed, or you use Erase All Entries on that iPhone. These drafts are stored locally and are not synced through iCloud.</li>
+  <li><strong>Apple Pay shop memory</strong>: the categories and names chosen for shops and the kinds of place found in Apple Maps stay in local preferences on that iPhone while the app's local data is retained; dismissed suggestions are forgotten after 30 days.</li>
   <li><strong>Local preferences and counters</strong>: remain while the app's local data is retained. Removing the app normally removes its local data; offloading the app retains data. Device backups may preserve earlier copies.</li>
   <li><strong>iCloud and device backups</strong>: uninstalling Spently does not itself erase cloud records or existing backups. Manage app storage and backups in your Apple Account's iCloud settings. To propagate entry deletions, erase them with sync enabled and allow sync to complete before uninstalling.</li>
   <li><strong>Exports</strong>: exported backups and CSV files remain wherever you saved or shared them. Delete those copies separately. Changes inside Spently do not update previously exported files.</li>
