@@ -19,7 +19,7 @@
 </header>
 
 <h1>Privacy Policy</h1>
-<p class="meta">Effective October 5, 2026 · Last updated December 17, 2026 · Applies to Spently 2.0.2 for iPhone</p>
+<p class="meta">Effective October 5, 2026 · Last updated December 30, 2026 · Applies to Spently 2.0.2 and later for iPhone</p>
 
 <div class="summary">
   <p><strong>The short version.</strong> Spently does not require a Spently account and includes no advertising, tracking or third-party analytics SDKs. Your financial records are stored on your iPhone and synced to your private iCloud database when iCloud Sync is enabled.</p>
@@ -67,6 +67,7 @@
 <ul>
   <li><strong>On your iPhone</strong>: the app's database and preferences hold your records, settings, pending reviews and local counters. The app also uses temporary working data while processing input.</li>
   <li><strong>In your private iCloud database</strong>: when iCloud Sync is enabled and available, CloudKit syncs entries, categories, trips and events and repeating rules, including associated transcripts and saved locations. Sync is enabled by default. You can turn it off in Settings › Data Management; the change takes effect after restarting the app. Turning it off does not delete data already in iCloud. The developer does not receive a copy of this private database.</li>
+  <li><strong>In a shared trip</strong> (Spently 2.1 and later): when you share a trip, it is kept in its own area of your iCloud, which Apple stores and shares through iCloud with the people who join it. Those who join keep it in the shared part of their own iCloud. The developer does not receive a copy and Spently runs no server for it.</li>
   <li><strong>In shared storage for widgets</strong>: Spently writes a local summary to an App Group container used by the app and its widgets. This is separate from the main financial database.</li>
   <li><strong>In exported files</strong>: a JSON backup includes entries, categories, trips and events, repeating rules, transcripts, saved locations and selected currency/display settings. It is not a complete copy of every local preference, pending draft, purchase record or free-use counter. CSV export contains a spreadsheet representation of your entries. Files go to the destination you choose, including a cloud provider if you select one.</li>
   <li><strong>In device backups</strong>: iOS or computer backups may retain app data according to your device backup settings. These backups are separate from Spently's iCloud Sync and manual export features.</li>
@@ -95,6 +96,11 @@
 
 <h3>Siri and Shortcuts</h3>
 <p>When you use Siri, Apple processes your request according to its Siri privacy settings and policies. Spently receives text from the request and can return a response to Siri. Within Spently, parsing and spending calculations occur on the device. Entries that cannot be completed immediately may be stored as pending reviews, including their transcripts. Open the app and save or dismiss each review to remove that pending draft. Erase All Entries also clears pending reviews on that iPhone; pending review drafts are not synced between devices.</p>
+
+<h3>Shared trips</h3>
+<p>From Spently 2.1 you can share a trip with the people you travel with. Sharing creates a link: anyone who has the link and an Apple Account can join, so send it only to people you mean to invite. You can stop sharing at any time, which removes the trip from everyone who joined.</p>
+<p>Everyone on a shared trip sees the name your Apple Account gives (your first name, as iCloud shares it), the portrait you choose and the entries shared on the trip: their amount, currency, date, shop or title, category, note, who paid and how they are split. Entries you keep Just Mine are not shared. Your other spending, trips and events are never shared.</p>
+<p>On each iPhone, Spently keeps the person's own share of a shared expense as an entry of their own, which stays theirs if they leave the trip or sharing stops. When you leave, your record on the trip notes when you left, so later expenses are not split with you. Notifications about a shared trip are created on your iPhone from what iCloud delivers; no notification server is involved.</p>
 
 <h3>Apple Pay payments</h3>
 <p>Spently can add Apple Pay payments by itself through a Shortcuts automation that you set up and control in the Shortcuts app. Spently does not read Wallet, your cards or your bank: it receives only what the automation passes to it, which is the payment's amount and shop name or the text of Wallet's payment notification. Each payment is saved as an entry like any other: on your iPhone, in your private iCloud database when iCloud Sync is on and with its location when Save Location is on. A payment made before the iPhone's first unlock after a restart is held in a small file on the iPhone that stays readable before that first unlock, so it can be added afterwards; the file is cleared once the payment is added. So that a payment reported by both the tap and Wallet's notification is added once, Spently keeps the amount, currency, shop name and time of recent payments in a small file on the iPhone for about 10 minutes; it isn't synced or sent anywhere. When Wallet's notification says a payment was declined, the entry it made is removed. You can pause payments in Settings › Apple Pay or turn the automation off in Shortcuts.</p>
@@ -159,6 +165,7 @@
   <li><strong>Apple Pay shop memory</strong>: the categories and names chosen for shops and the kinds of place found in Apple Maps stay in local preferences on that iPhone while the app's local data is retained; dismissed suggestions are forgotten after 30 days.</li>
   <li><strong>Local preferences and counters</strong>: remain while the app's local data is retained. Removing the app normally removes its local data; offloading the app retains data. Device backups may preserve earlier copies.</li>
   <li><strong>iCloud and device backups</strong>: uninstalling Spently does not itself erase cloud records or existing backups. Manage app storage and backups in your Apple Account's iCloud settings. To propagate entry deletions, erase them with sync enabled and allow sync to complete before uninstalling.</li>
+  <li><strong>Shared trips</strong>: a shared trip stays in the owner's iCloud until they stop sharing it or delete the trip. Leaving a trip removes it from your iPhone and your iCloud; the entries you shared stay on the trip for the others, as they were part of its costs.</li>
   <li><strong>Exports</strong>: exported backups and CSV files remain wherever you saved or shared them. Delete those copies separately. Changes inside Spently do not update previously exported files.</li>
   <li><strong>Apple purchases</strong>: Apple manages transaction-history retention. Canceling or deleting the app does not remove those records.</li>
   <li><strong>Support correspondence</strong>: your email address, messages and attachments are used to answer your request and handle related follow-up. You can request deletion using the contact address below, subject to any applicable record-retention obligations.</li>
